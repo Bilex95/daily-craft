@@ -25,10 +25,11 @@ Every project ships with open improvement ideas, and there's always at least one
 
 <!-- INDEX -->
 
-**139 projects and counting** — newest first.
+**140 projects and counting** — newest first.
 
 | Date | Project | Category |
 | --- | --- | --- |
+| 2026-11-30 | [Focus-Visible Button Set](projects/2026-11-30-focus-visible-button-set) | 🛠️ Craft |
 | 2026-11-29 | [Focus-Visible Button Set](projects/2026-11-29-focus-visible-button-set) | 🛠️ Craft |
 | 2026-11-28 | [Focus-Visible Button Set](projects/2026-11-28-focus-visible-button-set) | 🛠️ Craft |
 | 2026-11-27 | [Focus-Visible Button Set](projects/2026-11-27-focus-visible-button-set) | 🛠️ Craft |
